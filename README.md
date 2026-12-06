@@ -200,7 +200,8 @@ Projects are scoped individually, with custom quotations based on requirements.
 <div align="center">
 
 <!-- STATS_START -->
-<!-- Statistics cards will be inserted after the first successful workflow run. -->
+![GitHub statistics](./profile/stats.svg)
+![Top languages](./profile/top-langs.svg)
 <!-- STATS_END -->
 
 [![Public repositories](https://img.shields.io/badge/Explore_Public_Repositories-1E3550?style=for-the-badge&logo=github&logoColor=white)](https://github.com/BitsbyBhargav?tab=repositories)

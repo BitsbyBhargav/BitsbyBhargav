@@ -9,7 +9,7 @@
 [![Portfolio](https://img.shields.io/badge/Portfolio-1E3550?style=for-the-badge&logo=googlechrome&logoColor=white)](https://bitsbybhargav.github.io/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/bhargav-sonawane-b50605327/)
 [![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/Bhargav_Sonawane/)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:officialbhargav22@gmail.com)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sonawane.bhargav.22@gmail.com)
 
 ![Current role](https://img.shields.io/badge/Current_Role-Data_Science_Intern-427D86?style=flat-square)
 ![Graduation](https://img.shields.io/badge/Graduation-2028-1E3550?style=flat-square)
@@ -31,7 +31,7 @@ My projects explore how data, artificial intelligence, cloud infrastructure and 
 
 ## Featured Engineering Projects
 
-> **5 selected projects** spanning AI, cloud, data engineering, machine learning and business intelligence.
+> **6 selected projects** spanning AI, cloud, data engineering, machine learning and business intelligence.
 
 ### 01 — AuditLens | Flagship Project
 
@@ -44,8 +44,9 @@ A completed team academic application combining document screening, human review
 - **Contribution:** Team Lead & Primary Developer.
 - **Stack:** Java, Spring Boot, Python, FastAPI, NLP, BERT, SQL Server and AWS.
 - **Cloud architecture:** EC2, S3 Object Lock, Lambda, Step Functions and CloudFront.
+- **Research:** Co-authored *Audit Lens: Design and Implementation of an AI-Driven Secure Digital Document Management System for Legal and Investigation Documents*. Accepted at the National Conference on Computing & Information Engineering (NCCI 2026) on 9 December 2026 (paper ID `NCCI2026570853`). Registration confirmed on 13 December 2026.
 
-*Private repository. Recorded walkthrough available publicly on my portfolio; guided live demonstrations are available on request, subject to deployment availability.*
+*Private repository due to AWS infrastructure integrations and deployment-related implementation details. Recorded walkthrough available publicly on my portfolio; guided live demonstrations are available on request, subject to deployment availability.*
 
 [**Explore AuditLens and watch the recorded demo**](https://bitsbybhargav.github.io/projects/auditlens.html)
 
@@ -88,6 +89,18 @@ Individual academic project using the UCI Diabetes 130-US Hospitals dataset, wit
 `Python` · `SQL` · `Scikit-learn` · `Streamlit` · `Power BI` · `Tableau`
 
 [![View source](https://img.shields.io/badge/View_Repository-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/BitsbyBhargav/Healthcare-Intelligence-Platform) ![Last commit](https://img.shields.io/github/last-commit/BitsbyBhargav/Healthcare-Intelligence-Platform?style=flat-square&color=427D86)
+
+### 06 — Flowline
+
+**Local-first personal productivity application**
+
+Personal Android app for daily tasks, focus sessions, reflections and progress tracking. SQLite stores activity on the device, with optional Supabase sync. The November 2026 build passed 234 Flutter tests.
+
+`Flutter` · `Dart` · `Riverpod` · `SQLite` · `Supabase`
+
+*Intentionally private source repository.*
+
+[**Explore the Flowline case study**](https://bitsbybhargav.github.io/projects/flowline.html)
 
 
 ### Project evidence
@@ -220,7 +233,7 @@ Projects are scoped individually, with custom quotations based on requirements.
 
 ### Have a problem worth solving?
 
-[Explore my portfolio](https://bitsbybhargav.github.io/) · [Connect on LinkedIn](https://www.linkedin.com/in/bhargav-sonawane-b50605327/) · [Discuss a project](mailto:officialbhargav22@gmail.com)
+[Explore my portfolio](https://bitsbybhargav.github.io/) · [Connect on LinkedIn](https://www.linkedin.com/in/bhargav-sonawane-b50605327/) · [Discuss a project](mailto:sonawane.bhargav.22@gmail.com)
 
 *Building practical systems. Learning continuously. Thinking beyond the technical problem.*
 

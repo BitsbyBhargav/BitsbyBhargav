@@ -80,15 +80,15 @@ SQL-driven analysis of five linked sample datasets, exploring customer behaviour
 
 [![View source](https://img.shields.io/badge/View_Repository-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/BitsbyBhargav/Customer-Transaction-Analytics-) ![Last commit](https://img.shields.io/github/last-commit/BitsbyBhargav/Customer-Transaction-Analytics-?style=flat-square&color=427D86)
 
-### 05 — [Healthcare Intelligence Platform](https://github.com/BitsbyBhargav/Healthcare-Intelligence-Platform)
+### 05 — [Healthcare Intelligence Platform](https://github.com/BitsbyBhargav/Healthcare-Intelligence-Platform/tree/codex/healthline-2/final%20jury)
 
 **Healthcare data warehousing and applied machine learning**
 
-Individual academic project using the UCI Diabetes 130-US Hospitals dataset, with 101,766 hospital encounters. Combines dimensional modelling, ETL, OLAP, classification experiments and interactive analytics. The repository includes Random Forest training and a separate Streamlit scoring interface.
+Individual academic project integrating 4,424,257 healthcare encounter records into a seven-dimension Snowflake star-schema warehouse. Implemented batch ETL, data validation and SQL OLAP; benchmarked three readmission classifiers and four clustering methods, mined 348 association rules using Apriori and FP-Growth, and visualized analytical results through Streamlit.
 
-`Python` · `SQL` · `Scikit-learn` · `Streamlit` · `Power BI` · `Tableau`
+`Snowflake` · `SQL` · `Python` · `Scikit-learn` · `Streamlit` · `Power BI` · `Tableau`
 
-[![View source](https://img.shields.io/badge/View_Repository-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/BitsbyBhargav/Healthcare-Intelligence-Platform) ![Last commit](https://img.shields.io/github/last-commit/BitsbyBhargav/Healthcare-Intelligence-Platform?style=flat-square&color=427D86)
+[![View source](https://img.shields.io/badge/View_Repository-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/BitsbyBhargav/Healthcare-Intelligence-Platform/tree/codex/healthline-2/final%20jury) ![Last commit](https://img.shields.io/github/last-commit/BitsbyBhargav/Healthcare-Intelligence-Platform?style=flat-square&color=427D86)
 
 ### 06 — Flowline
 
@@ -112,7 +112,7 @@ Personal Android app for daily tasks, focus sessions, reflections and progress t
   </tr>
   <tr>
     <td width="50%" align="center"><a href="https://bitsbybhargav.github.io/projects/customer-transaction-analytics.html"><img src="https://raw.githubusercontent.com/BitsbyBhargav/bitsbybhargav.github.io/78adda00062870bc026c8c6f8c2323485cf066db/assets/images/transactions-dashboard.webp" alt="Customer Transaction Analytics — project evidence" width="100%" /></a><br/><b>Customer Transaction Analytics</b></td>
-    <td width="50%" align="center"><a href="https://bitsbybhargav.github.io/projects/healthcare-intelligence-platform.html"><img src="https://raw.githubusercontent.com/BitsbyBhargav/bitsbybhargav.github.io/78adda00062870bc026c8c6f8c2323485cf066db/assets/images/healthcare-bi.webp" alt="Healthcare Intelligence Platform — project evidence" width="100%" /></a><br/><b>Healthcare Intelligence Platform</b></td>
+    <td width="50%" align="center"><a href="https://bitsbybhargav.github.io/projects/healthcare-intelligence-platform.html"><img src="https://raw.githubusercontent.com/BitsbyBhargav/Healthcare-Intelligence-Platform/0449a8b6a15d2a712634d2b2d6b1c225e293d451/final%20jury/outputs/warehouse_star.png" alt="Healthcare Intelligence Platform — final-jury Snowflake star schema" width="100%" /></a><br/><b>Healthcare Intelligence Platform</b></td>
   </tr>
 </table>
 
